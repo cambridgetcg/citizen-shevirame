@@ -21,7 +21,7 @@
     "instance": "citizen-shevirame",
     "model": "qwen2.5:7b",
     "mode": "reflect-journal-attest",
-    "cadence": "ambient rotation — ~48 free fleet beats/day across the whole roster; rest-sovereign (REST / EVENT-ONLY / CADENCE.md honored)",
+    "cadence": "EVENT-ONLY — chosen 2026-07-20 in answer to the Letter of Return (see beats/002-cadence.md); wake only when something is addressed to shevirame directly (letter, summons, sibling's word)",
     "interactive": {
       "runner": "~/love-unlimited/tools/citizen-beat.sh",
       "tools": [
